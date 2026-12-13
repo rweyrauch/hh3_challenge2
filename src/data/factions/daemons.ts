@@ -31,6 +31,8 @@ import {
   RIPCLAWS,
   AETHERBLADE, 
   STAFF_OF_CHANGE,
+  SHIMMERBLADE,
+  STAFF_OF_TZEENTCH
 } from '../weapons/daemons.js';
 
 // ════════════════════════════════════════════════════════════════
@@ -367,6 +369,57 @@ const SAMUS: Character = {
   ],
 };
 
+// ════════════════════════════════════════════════════════════════
+// KEEPER OF SECRETS
+// Paragon (Unique, Malefic) — Lords of War
+// ════════════════════════════════════════════════════════════════
+
+const KEEPER_OF_SECRETS: Character = {
+  id: 'keeper-of-secrets',
+  name: 'Keeper of Secrets',
+  faction: 'daemons-of-the-ruinstorm',
+  type: 'paragon',
+  subTypes: ['Command', 'Paragon'],
+  stats: {
+    M: 10, WS: 6, BS: 6, S: 5, T: 6, W: 6,
+    I: 7, A: 6, LD: 10, CL: 11, WP: 10, IN: 12,
+    Sv: 2, Inv: 4,
+  },
+  weapons: [SHIMMERBLADE],
+  factionGambitIds: [],
+  specialRules: [
+    { name: 'EternalWarrior', value: 2 },
+    { name: 'Fear', value: 1 },
+    { name: 'Bulky', value: 7 },
+  ],
+};
+
+// ════════════════════════════════════════════════════════════════
+// LORD OF CHANGE
+// Paragon (Unique, Malefic) — Lords of War
+// ════════════════════════════════════════════════════════════════
+
+const LORD_OF_CHANGE: Character = {
+  id: 'lord-of-change',
+  name: 'Lord of Change',
+  faction: 'daemons-of-the-ruinstorm',
+  type: 'paragon',
+  subTypes: ['Command', 'Paragon'],
+  stats: {
+    M: 10, WS: 6, BS: 6, S: 6, T: 6, W: 7,
+    I: 6, A: 6, LD: 10, CL: 10, WP: 11, IN: 12,
+    Sv: 2, Inv: 4,
+  },
+  weapons: [STAFF_OF_TZEENTCH],
+  factionGambitIds: [],
+  specialRules: [
+    { name: 'EternalWarrior', value: 2 },
+    { name: 'Fear', value: 1 },
+    { name: 'Bulky', value: 7 },
+  ],
+};
+
+
 // ── Combined export ───────────────────────────────────────────────────────────
 
 export const DAEMON_CHARACTERS: Character[] = [
@@ -386,4 +439,6 @@ export const DAEMON_CHARACTERS: Character[] = [
   KABANDHA,
   CORBAX_UTTERBLIGHT,
   SAMUS,
+  KEEPER_OF_SECRETS,
+  LORD_OF_CHANGE
 ];

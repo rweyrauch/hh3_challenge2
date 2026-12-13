@@ -189,3 +189,33 @@ export const BLADE_OF_SAMUS: Weapon = {
     traits: ['Immaterial'],
   })],
 };
+
+/** Shimmerblade: I, A, S, AP2, D2, Critical Hit(5+), Force(S), Phase(WP) */
+export const SHIMMERBLADE: Weapon = {
+  name: 'Shimmerblade',
+  type: 'melee',
+  profiles: [profile({
+    profileName: 'Shimmerblade',
+    ap: 2, damage: 2,
+    specialRules: [
+      { name: 'CriticalHit', threshold: 5 }, 
+      {name: 'Force', characteristic: 'S'}
+    ],
+    traits: ['Immaterial'],
+  })]
+};
+
+/** Staff of Tzeentch: I, A, S, AP2, D2, Critical Hit(6+), Force(S) */
+export const STAFF_OF_TZEENTCH: Weapon = {
+  name: 'Staff of Tzeentch',
+  type: 'melee',
+  profiles: [profile({
+    profileName: 'Staff of Tzeentch',
+    ap: 2, damage: 2,
+    specialRules: [
+      { name: 'CriticalHit', threshold: 6 },
+      {name: 'Force', characteristic: 'S'}
+    ],
+    traits: ['Immaterial'],
+  })]
+};
