@@ -26,6 +26,11 @@ import {
   BANEAXE,
   REAPING_CLAWS,
   BLADE_OF_SAMUS,
+  TORMENTOR_BLADE,
+  CHANGEBLADE,
+  RIPCLAWS,
+  AETHERBLADE, 
+  STAFF_OF_CHANGE,
 } from '../weapons/daemons.js';
 
 // ════════════════════════════════════════════════════════════════
@@ -73,6 +78,144 @@ const RUINSTORM_SOVEREIGN_WINGS: Character = {
   ],
 };
 
+// ════════════════════════════════════════════════════════════════
+// ASCENDANT LORD OF SLAANESH
+// Infantry (Champion, Malefic) — Command
+// ════════════════════════════════════════════════════════════════
+
+const ASCENDANT_LORD_OF_SLAANESH: Character = {
+  id: 'ascendant-lord-of-slaanesh',
+  name: 'Ascendant Lord of Slaanesh',
+  faction: 'daemons-of-the-ruinstorm',
+  type: 'infantry',
+  subTypes: ['Champion'],
+  stats: {
+    M: 7, WS: 6, BS: 5, S: 6, T: 6, W: 6,
+    I: 5, A: 4, LD: 9, CL: 9, WP: 9, IN: 7,
+    Sv: 2, Inv: 4,
+  },
+  weapons: [TORMENTOR_BLADE],
+  factionGambitIds: [],
+  specialRules: [
+    { name: 'EternalWarrior', value: 1 },
+    { name: 'Fear', value: 1 },
+    { name: 'Bulky', value: 7 },
+  ],
+};
+
+const ASCENDANT_LORD_OF_SLAANESH_WINGS: Character = {
+  id: 'ascendant-lord-of-slaanesh-wings',
+  name: 'Ascendant Lord of Slaanesh with Wings',
+  faction: 'daemons-of-the-ruinstorm',
+  type: 'infantry',
+  subTypes: ['Champion'],
+  stats: {
+    M: 12, WS: 6, BS: 5, S: 6, T: 6, W: 6,
+    I: 5, A: 4, LD: 9, CL: 9, WP: 9, IN: 7,
+    Sv: 2, Inv: 4,
+  },
+  weapons: [TORMENTOR_BLADE],
+  factionGambitIds: [],
+  specialRules: [
+    { name: 'EternalWarrior', value: 1 },
+    { name: 'Fear', value: 1 },
+    { name: 'Bulky', value: 8 },
+  ],
+};
+
+// ════════════════════════════════════════════════════════════════
+// HERALD OF SLAANESH
+// Infantry (Champion, Malefic) — Command
+// ════════════════════════════════════════════════════════════════
+
+const HERALD_OF_SLAANESH: Character = {
+  id: 'herald-of-slaanesh',
+  name: 'Herald of Slaanesh',
+  faction: 'daemons-of-the-ruinstorm',
+  type: 'infantry',
+  subTypes: ['Champion'],
+  stats: {
+    M: 7, WS: 5, BS: 3, S: 5, T: 3, W: 3,
+    I: 5, A: 4, LD: 8, CL: 8, WP: 9, IN: 8,
+    Sv: 4, Inv: 5,
+  },
+  weapons: [RIPCLAWS],
+  factionGambitIds: [],
+  specialRules: [
+    { name: 'EternalWarrior', value: 1 },
+    { name: 'Fear', value: 1 },
+  ],
+};
+
+// ════════════════════════════════════════════════════════════════
+// ASCENDANT LORD OF TZEENTCH
+// Infantry (Champion, Malefic) — Command
+// ════════════════════════════════════════════════════════════════
+
+const ASCENDANT_LORD_OF_TZEENTCH: Character = {
+  id: 'ascendant-lord-of-tzeentch',
+  name: 'Ascendant Lord of Tzeentch',
+  faction: 'daemons-of-the-ruinstorm',
+  type: 'infantry',
+  subTypes: ['Champion'],
+  stats: {
+    M: 7, WS: 6, BS: 5, S: 6, T: 6, W: 6,
+    I: 5, A: 4, LD: 9, CL: 9, WP: 9, IN: 7,
+    Sv: 2, Inv: 4,
+  },
+  weapons: [CHANGEBLADE],
+  factionGambitIds: [],
+  specialRules: [
+    { name: 'EternalWarrior', value: 1 },
+    { name: 'Fear', value: 1 },
+    { name: 'Bulky', value: 7 },
+  ],
+};
+
+const ASCENDANT_LORD_OF_TZEENTCH_WINGS: Character = {
+  id: 'ascendant-lord-of-tzeentch-wings',
+  name: 'Ascendant Lord of Tzeentch with Wings',
+  faction: 'daemons-of-the-ruinstorm',
+  type: 'infantry',
+  subTypes: ['Champion'],
+  stats: {
+    M: 12, WS: 6, BS: 5, S: 6, T: 6, W: 6,
+    I: 5, A: 4, LD: 9, CL: 9, WP: 9, IN: 7,
+    Sv: 2, Inv: 4,
+  },
+  weapons: [CHANGEBLADE],
+  factionGambitIds: [],
+  specialRules: [
+    { name: 'EternalWarrior', value: 1 },
+    { name: 'Fear', value: 1 },
+    { name: 'Bulky', value: 8 },
+  ],
+};
+
+// ════════════════════════════════════════════════════════════════
+// HERALD OF TZEENTCH
+// Infantry (Champion, Malefic) — Command
+// ════════════════════════════════════════════════════════════════
+
+const HERALD_OF_TZEENTCH: Character = {
+  id: 'herald-of-tzeentch',
+  name: 'Herald of Tzeentch',
+  faction: 'daemons-of-the-ruinstorm',
+  type: 'infantry',
+  subTypes: ['Champion'],
+  stats: {
+    M: 7, WS: 5, BS: 3, S: 5, T: 4, W: 3,
+    I: 5, A: 4, LD: 8, CL: 8, WP: 9, IN: 8,
+    Sv: 4, Inv: 5,
+  },
+  weapons: [AETHERBLADE, STAFF_OF_CHANGE],
+  factionGambitIds: [],
+  specialRules: [
+    { name: 'EternalWarrior', value: 1 },
+    { name: 'Fear', value: 1 },
+    { name: 'Bulky', value: 3 },
+  ],
+};
 // ════════════════════════════════════════════════════════════════
 // RUINSTORM DAEMON HIERARCH
 // Infantry (Champion, Malefic) — Command
@@ -233,6 +376,12 @@ export const DAEMON_CHARACTERS: Character[] = [
   RUINSTORM_HIERARCH,
   RUINSTORM_HIERARCH_WINGS,
   RUINSTORM_HARBINGER,
+  ASCENDANT_LORD_OF_SLAANESH,
+  ASCENDANT_LORD_OF_SLAANESH_WINGS,
+  ASCENDANT_LORD_OF_TZEENTCH,
+  ASCENDANT_LORD_OF_TZEENTCH_WINGS,
+  HERALD_OF_SLAANESH,
+  HERALD_OF_TZEENTCH,
   // Named Daemon Lords
   KABANDHA,
   CORBAX_UTTERBLIGHT,

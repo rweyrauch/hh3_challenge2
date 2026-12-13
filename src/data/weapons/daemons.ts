@@ -64,6 +64,65 @@ export const HIERARCH_GREATBLADE: Weapon = {
   })],
 };
 
+/** Tormentor blade: I, A, S, AP2, D2, Duellist's Edge(1), Critical Hit(6+), Phage(WP) */
+export const TORMENTOR_BLADE: Weapon = {
+  name: 'Tormentor Blade',
+  type: 'melee',
+  profiles: [profile({
+    profileName: 'Tormentor Blade',
+    initiativeModifier: { kind: 'add', value: 1 },    
+    ap: 2, damage: 2,
+    specialRules: [
+      { name: 'DuellistsEdge', value: 1 },
+      { name: 'CriticalHit', threshold: 6 }
+    ],
+    traits: ['Immaterial'],
+  })],
+};
+
+/** Changeblade: I, A, S, AP2, D2, Duellist's Edge(1), Critical Hit(6+) */
+export const CHANGEBLADE: Weapon = {
+  name: 'Changeblade',
+  type: 'melee',
+  profiles: [profile({
+    profileName: 'Changeblade',   
+    ap: 2, damage: 2,
+    specialRules: [
+      { name: 'DuellistsEdge', value: 1 },
+      { name: 'CriticalHit', threshold: 6 }
+    ],
+    traits: ['Immaterial'],
+  })],
+};
+
+/** Aetherblade: I, +2A, S, AP3, D1, Breaching(5+)) */
+export const AETHERBLADE: Weapon = {
+  name: 'Aetherblade',
+  type: 'melee',
+  profiles: [profile({
+    profileName: 'Aetherblade',   
+    attacksModifier: { kind: 'add', value: 2 },
+    ap: 3, damage: 1,
+    specialRules: [
+      { name: 'Breaching', threshold: 5 }
+    ],
+    traits: ['Immaterial'],
+  })],
+};
+
+/** Staff of Change: -3I, A, +3S, AP2, D1) */
+export const STAFF_OF_CHANGE: Weapon = {
+  name: 'Staff of Change',
+  type: 'melee',
+  profiles: [profile({
+    profileName: 'Staff of Change',   
+    initiativeModifier: { kind: 'add', value: -3 },
+    strengthModifier: { kind: 'add', value: 3 },
+    ap: 2, damage: 1,
+    traits: ['Immaterial'],
+  })],
+};
+
 /** Harbinger blade: I, A, S, AP3, D1, Breaching(5+), Shred(6+) */
 export const HARBINGER_BLADE: Weapon = {
   name: 'Harbinger Blade',
@@ -77,6 +136,20 @@ export const HARBINGER_BLADE: Weapon = {
     ],
     traits: ['Immaterial'],
   })],
+};
+
+export const RIPCLAWS: Weapon = {
+  name: 'Ripclaws',
+  type: 'melee',
+  profiles: [profile({
+    profileName: 'Ripclaws',
+    ap: 3, damage: 1,
+    specialRules: [
+      { name: 'Rending', threshold: 6 },
+      { name: 'Breaching', threshold: 6 }
+    ],
+    traits: ['Immaterial'],
+  })]
 };
 
 // ── Named character weapons ───────────────────────────────────────────────────
